@@ -1,6 +1,6 @@
 # Kibo-RPC 7 ｜ Regular 組飛行策略
 
-**R4 Hard 91.10 分，通過 9/10。未觸發額外補轉，CP01 因時間預算跳過。** [R4 策略](src/R4/krpc_strategy.py) · [三場姿態分析](docs/r4.md) · [航段 CSV](runs/motion.csv)
+**R4 Hard 91.10 分，通過 9/10。未觸發額外補轉，CP01 因時間預算跳過。** [R4 策略](src/R4/krpc_strategy.py) · [四場姿態分析](docs/r4.md) · [航段 CSV](runs/motion.csv)
 
 | 版本 | 難度 | 網頁分數 | 通過含終點 | Lv3 / Lv2 / Lv1 | 耗時 | 證據 |
 |---|---|---:|---:|---:|---:|---|
