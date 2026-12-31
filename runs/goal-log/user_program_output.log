@@ -1,0 +1,59 @@
+[rosout][INFO] 2026-12-17 02:21:51,210: [krpc7th-log-guided-goal] Initialized (aruco_available=True)
+[rosout][INFO] 2026-12-17 02:21:53,292: Received /ib2_user/start: id: 0
+[rosout][INFO] 2026-12-17 02:21:53,321: mission_start [attempt=1]: success=True msg=accepted
+[rosout][INFO] 2026-12-17 02:21:58,357: get_checkpoints [attempt=1]: success=True
+[rosout][INFO] 2026-12-17 02:21:58,361: Planned optimal POS_ATT route (8 checkpoints, goal=12): [6, 2, 4, 5, 10, 3, 7, 12]
+[rosout][INFO] 2026-12-17 02:21:58,363: === Step 1/8: Visiting CP06 (is_goal=False, remaining=298.3s) ===
+[rosout][INFO] 2026-12-17 02:21:58,365: Move [CP06-try1] -> pos=(1.781, -0.145, 0.259) quat=(0.4015, 0.4222, -0.4560, 0.6728)
+[rosout][INFO] 2026-12-17 02:23:20,776: Move [CP06-try1] finished in 28.09s: ok=True code=0
+[rosout][INFO] 2026-12-17 02:23:21,434: [CP06] Pre-judge #1: est_lv=3 pos_err=0.013m center=2.78deg roll=1.12deg aruco=yes(2.55deg) rem=269.9s
+[rosout][INFO] 2026-12-17 02:23:28,487: checkpoint_passed(id=6) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-17 02:23:28,489: [CP06] PASSED on attempt 1!
+[rosout][INFO] 2026-12-17 02:23:28,491: === Step 2/8: Visiting CP02 (is_goal=False, remaining=267.1s) ===
+[rosout][INFO] 2026-12-17 02:23:28,494: Move [CP02-try1] -> pos=(2.966, -0.501, 0.728) quat=(0.4893, -0.4726, -0.5197, 0.5169)
+[rosout][INFO] 2026-12-17 02:25:03,993: Move [CP02-try1] finished in 32.81s: ok=True code=0
+[rosout][INFO] 2026-12-17 02:25:04,776: [CP02] Pre-judge #1: est_lv=3 pos_err=0.010m center=1.10deg roll=1.10deg aruco=yes(1.10deg) rem=234.0s
+[rosout][INFO] 2026-12-17 02:25:06,833: checkpoint_passed(id=2) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-17 02:25:06,835: [CP02] PASSED on attempt 1!
+[rosout][INFO] 2026-12-17 02:25:06,838: === Step 3/8: Visiting CP04 (is_goal=False, remaining=233.2s) ===
+[rosout][INFO] 2026-12-17 02:25:06,841: Move [CP04-try1] -> pos=(4.130, -0.504, 0.530) quat=(0.6730, -0.6035, -0.2914, 0.3129)
+[rosout][INFO] 2026-12-17 02:26:17,875: Move [CP04-try1] finished in 24.32s: ok=True code=0
+[rosout][INFO] 2026-12-17 02:26:18,440: [CP04] Pre-judge #1: est_lv=3 pos_err=0.014m center=2.15deg roll=1.54deg aruco=yes(1.36deg) rem=208.6s
+[rosout][INFO] 2026-12-17 02:26:20,506: checkpoint_passed(id=4) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-17 02:26:20,508: [CP04] PASSED on attempt 1!
+[rosout][INFO] 2026-12-17 02:26:20,509: === Step 4/8: Visiting CP05 (is_goal=False, remaining=207.8s) ===
+[rosout][INFO] 2026-12-17 02:26:20,511: Move [CP05-try1] -> pos=(5.878, -0.524, 0.922) quat=(0.6057, -0.7465, -0.2583, 0.0959)
+[rosout][INFO] 2026-12-17 02:27:49,750: Move [CP05-try1] finished in 30.86s: ok=True code=0
+[rosout][INFO] 2026-12-17 02:27:52,403: [CP05] Pre-judge #1: est_lv=3 pos_err=0.014m center=2.37deg roll=1.04deg aruco=yes(2.37deg) rem=175.9s
+[rosout][INFO] 2026-12-17 02:27:54,453: checkpoint_passed(id=5) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-17 02:27:54,455: [CP05] PASSED on attempt 1!
+[rosout][INFO] 2026-12-17 02:27:54,462: === Step 5/8: Visiting CP10 (is_goal=False, remaining=175.0s) ===
+[rosout][INFO] 2026-12-17 02:27:54,468: Move [CP10-try1] -> pos=(5.947, 0.052, 1.395) quat=(0.0500, -0.7717, -0.0060, 0.6340)
+[rosout][INFO] 2026-12-17 02:29:02,567: Move [CP10-try1] finished in 23.82s: ok=True code=0
+[rosout][INFO] 2026-12-17 02:29:03,166: [CP10] Pre-judge #1: est_lv=3 pos_err=0.011m center=5.32deg roll=0.54deg aruco=yes(5.32deg) rem=150.9s
+[rosout][INFO] 2026-12-17 02:29:05,195: checkpoint_passed(id=10) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-17 02:29:05,198: [CP10] PASSED on attempt 1!
+[rosout][INFO] 2026-12-17 02:29:05,200: === Step 6/8: Visiting CP03 (is_goal=False, remaining=150.2s) ===
+[rosout][INFO] 2026-12-17 02:29:05,202: Move [CP03-try1] -> pos=(3.419, -0.533, 0.382) quat=(-0.3632, 0.2483, -0.7377, 0.5121)
+[rosout][INFO] 2026-12-17 02:31:10,824: Move [CP03-try1] finished in 42.63s: ok=True code=0
+[rosout][INFO] 2026-12-17 02:31:11,796: [CP03] Pre-judge #1: est_lv=3 pos_err=0.013m center=2.15deg roll=1.21deg aruco=yes(2.15deg) rem=107.2s
+[rosout][INFO] 2026-12-17 02:31:13,854: checkpoint_passed(id=3) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-17 02:31:13,857: [CP03] PASSED on attempt 1!
+[rosout][INFO] 2026-12-17 02:31:13,858: === Step 7/8: Visiting CP07 (is_goal=False, remaining=106.5s) ===
+[rosout][INFO] 2026-12-17 02:31:13,860: Move [CP07-try1] -> pos=(1.422, -0.502, 0.360) quat=(-0.6935, 0.6487, -0.2232, 0.2202)
+[rosout][INFO] 2026-12-17 02:33:07,741: Move [CP07-try1] finished in 37.71s: ok=True code=0
+[rosout][INFO] 2026-12-17 02:33:08,343: [CP07] Pre-judge #1: est_lv=3 pos_err=0.014m center=2.92deg roll=1.53deg aruco=yes(2.92deg) rem=68.5s
+[rosout][INFO] 2026-12-17 02:33:10,392: checkpoint_passed(id=7) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-17 02:33:10,395: [CP07] PASSED on attempt 1!
+[rosout][INFO] 2026-12-17 02:33:10,398: === Step 8/8: Visiting CP12 (is_goal=True, remaining=67.6s) ===
+[rosout][INFO] 2026-12-17 02:33:10,412: Move [CP12-GOAL-try1] -> pos=(0.480, 0.015, 0.018) quat=(0.1276, -0.0811, -0.9864, 0.0642)
+[rosout][INFO] 2026-12-17 02:34:44,060: Move [CP12-GOAL-try1] finished in 33.65s: ok=True code=0
+[rosout][INFO] 2026-12-17 02:34:45,680: [CP12-GOAL] Pre-judge #1: est_lv=3 pos_err=0.013m center=2.50deg roll=1.69deg aruco=yes(11.07deg) rem=33.3s
+[rosout][INFO] 2026-12-17 02:34:47,726: checkpoint_passed(id=12) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-17 02:34:47,728: [CP12-GOAL] PASSED on attempt 1!
+[rosout][INFO] 2026-12-17 02:34:47,729: Patrol finished (passed 8/8, remaining=32.5s). Reporting mission_finished.
+[rosout][INFO] 2026-12-17 02:34:47,755: mission_finished [attempt=1]: success=True msg=accepted remaining=32.5s
+[rosout][INFO] 2026-12-17 02:34:56,734: Received /ib2_user/stop request; cancelling active actions
+[rosout][INFO] 2026-12-17 02:34:56,737: finish processing
+shutdown request: user request
+[krpc_user-2] process has finished cleanly

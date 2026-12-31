@@ -1,0 +1,61 @@
+[rosout][INFO] 2026-12-31 02:28:45,920: [Kibo7-169-R2] course=regular aruco=True
+[rosout][INFO] 2026-12-31 02:28:50,130: /event/mission_start success=True remaining=300.00
+[rosout][INFO] 2026-12-31 02:28:50,165: /mission/get_checkpoints success=True remaining=299.98
+[rosout][INFO] 2026-12-31 02:28:50,183: Plan [2, 3, 5, 11, 10, 8, 4, 6, 9, 12] ETA=207.2 slack=73.8 scale=1.00/1.00
+[rosout][INFO] 2026-12-31 02:28:50,188: CP02 target=[2.9976, -0.5035, 0.6376] xyzw=[-0.38634, 0.30526, -0.65663, 0.5713] eta=29.47 left=299.98
+[rosout][INFO] 2026-12-31 02:30:31,910: CP02 move code=0 elapsed=37.03
+[rosout][WARN] 2026-12-31 02:30:32,548: CP2: no synchronized image, using navigation
+[rosout][INFO] 2026-12-31 02:30:32,550: CP02 before check: level=3 d=0.0303 center=0.82 roll=2.12 image=- left=262.67
+[rosout][INFO] 2026-12-31 02:30:35,247: CP02 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 02:30:35,257: Plan [3, 5, 11, 10, 8, 4, 6, 9, 12] ETA=203.4 slack=40.8 scale=1.21/1.09
+[rosout][INFO] 2026-12-31 02:30:35,259: CP03 target=[3.3504, -0.5031, 0.4844] xyzw=[-0.61762, 0.64014, -0.35713, 0.28501] eta=14.77 left=261.65
+[rosout][INFO] 2026-12-31 02:31:29,392: CP03 move code=0 elapsed=19.80
+[rosout][WARN] 2026-12-31 02:31:30,012: CP3: no synchronized image, using navigation
+[rosout][INFO] 2026-12-31 02:31:30,016: CP03 before check: level=3 d=0.0408 center=0.71 roll=1.89 image=- left=241.57
+[rosout][INFO] 2026-12-31 02:31:32,459: CP03 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 02:31:32,466: Plan [5, 11, 10, 8, 4, 6, 9, 12] ETA=225.5 slack=-0.7 scale=1.46/1.36
+[rosout][INFO] 2026-12-31 02:31:32,470: CP05 target=[5.6703, -0.5084, 0.9024] xyzw=[-0.54093, 0.51294, -0.3922, 0.53896] eta=31.31 left=240.55
+[rosout][INFO] 2026-12-31 02:33:08,317: CP05 move code=0 elapsed=36.40
+[rosout][WARN] 2026-12-31 02:33:09,591: CP5: no synchronized image, using navigation
+[rosout][INFO] 2026-12-31 02:33:09,594: CP05 before check: level=3 d=0.0312 center=1.49 roll=1.57 image=- left=203.68
+[rosout][INFO] 2026-12-31 02:33:12,368: CP05 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 02:33:12,374: Plan [11, 10, 8, 4, 6, 9, 12] ETA=210.4 slack=-21.9 scale=1.65/1.41
+[rosout][INFO] 2026-12-31 02:33:12,377: CP11 target=[6.674, 0.3661, 1.1436] xyzw=[-0.92309, -0.02811, -0.07676, 0.37579] eta=29.26 left=202.65
+[rosout][INFO] 2026-12-31 02:34:40,380: CP11 move code=0 elapsed=30.22
+[rosout][WARN] 2026-12-31 02:34:42,472: CP11: no synchronized image, using navigation
+[rosout][INFO] 2026-12-31 02:34:42,475: CP11 before check: level=2 d=0.1353 center=9.47 roll=8.52 image=- left=171.53
+[rosout][INFO] 2026-12-31 02:34:45,159: CP11 check #1 passed=True message=checkpoint accepted: band=2
+[rosout][INFO] 2026-12-31 02:34:45,164: Plan [10, 8, 4, 6, 9, 12] ETA=182.9 slack=-25.0 scale=1.67/1.42
+[rosout][INFO] 2026-12-31 02:34:45,167: CP10 target=[5.8126, -0.0613, 1.3875] xyzw=[-0.02144, -0.67517, 0.07698, 0.73332] eta=30.25 left=170.50
+[rosout][INFO] 2026-12-31 02:36:32,020: CP10 move code=0 elapsed=37.19
+[rosout][INFO] 2026-12-31 02:36:32,624: CP10 before check: level=2 d=0.1002 center=7.35 roll=4.41 image=- left=133.06
+[rosout][INFO] 2026-12-31 02:36:35,477: CP10 check #1 passed=True message=checkpoint accepted: band=2
+[rosout][INFO] 2026-12-31 02:36:35,481: Plan [8, 4, 6, 9, 12] ETA=162.9 slack=-41.8 scale=1.77/1.55
+[rosout][INFO] 2026-12-31 02:36:35,483: CP08 target=[4.9024, 0.1501, 1.3795] xyzw=[0.2443, -0.74375, 0.25574, 0.56724] eta=24.01 left=132.04
+[rosout][INFO] 2026-12-31 02:37:39,260: CP08 move code=0 elapsed=23.20
+[rosout][WARN] 2026-12-31 02:37:39,789: CP8: no synchronized image, using navigation
+[rosout][INFO] 2026-12-31 02:37:39,791: CP08 before check: level=3 d=0.0392 center=0.25 roll=1.24 image=- left=108.61
+[rosout][INFO] 2026-12-31 02:37:42,207: CP08 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 02:37:42,211: Plan [4, 6, 9, 12] ETA=137.5 slack=-39.3 scale=1.75/1.54
+[rosout][INFO] 2026-12-31 02:37:42,213: CP04 target=[4.1476, -0.4824, 0.609] xyzw=[0.65143, -0.55254, -0.40378, 0.32756] eta=31.05 left=107.59
+[rosout][INFO] 2026-12-31 02:38:57,610: CP04 move code=0 elapsed=28.06
+[rosout][WARN] 2026-12-31 02:38:58,139: CP4: no synchronized image, using navigation
+[rosout][INFO] 2026-12-31 02:38:58,141: CP04 before check: level=3 d=0.0334 center=2.39 roll=0.71 image=- left=79.34
+[rosout][INFO] 2026-12-31 02:39:00,881: CP04 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 02:39:00,883: Plan [6, 9, 12] ETA=103.3 slack=-32.8 scale=1.69/1.49
+[rosout][INFO] 2026-12-31 02:39:00,885: CP06 target=[1.8584, -0.3767, 0.268] xyzw=[0.73187, 0.09283, -0.67369, -0.04345] eta=39.82 left=78.32
+[rosout][INFO] 2026-12-31 02:40:42,728: CP06 move code=0 elapsed=36.08
+[rosout][WARN] 2026-12-31 02:40:44,147: CP6: no synchronized image, using navigation
+[rosout][INFO] 2026-12-31 02:40:44,149: CP06 before check: level=3 d=0.0530 center=1.16 roll=1.04 image=- left=41.71
+[rosout][INFO] 2026-12-31 02:40:46,837: CP06 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 02:40:46,839: Plan [9, 12] ETA=61.7 slack=-27.3 scale=1.63/1.47
+[rosout][WARN] 2026-12-31 02:40:46,841: Only time for goal approach, outstanding=[9]
+[rosout][INFO] 2026-12-31 02:40:46,843: CP12 GOAL target=[0.4786, 0.0341, 0.0111] xyzw=[0.09987, -0.94334, -0.30609, -0.0803] eta=35.61 left=40.69
+[rosout][INFO] 2026-12-31 02:42:25,699: CP12 GOAL move code=0 elapsed=34.12
+[rosout][WARN] 2026-12-31 02:42:26,300: CP12: no synchronized image, using navigation
+[rosout][INFO] 2026-12-31 02:42:26,302: CP12 GOAL before check: level=3 d=0.0281 center=4.30 roll=2.96 image=- left=6.34
+[rosout][INFO] 2026-12-31 02:42:28,928: CP12 GOAL check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 02:42:29,492: At goal; confirmed=9/10 passed=[2, 3, 4, 5, 6, 8, 10, 11, 12] left=5.11
+[rosout][INFO] 2026-12-31 02:42:29,518: /event/mission_finished success=True remaining=5.10
+shutdown request: user request
+[krpc_user-2] process has finished cleanly

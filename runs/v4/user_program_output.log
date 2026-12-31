@@ -1,0 +1,83 @@
+[rosout][INFO] 2026-12-24 03:41:11,507: start id: 0
+[rosout][INFO] 2026-12-24 03:41:16,540: mission_start result: success=True message=accepted
+[rosout][INFO] 2026-12-24 03:41:18,805: [krpc7th-precision-stability-v4] Running through sample USER EDIT AREA
+[rosout][INFO] 2026-12-24 03:41:18,837: get_checkpoints [attempt=1]: success=True
+[rosout][INFO] 2026-12-24 03:41:18,848: Planned optimal POS_ATT route (10 checkpoints, goal=12): [6, 7, 3, 2, 4, 5, 11, 8, 9, 12]
+[rosout][INFO] 2026-12-24 03:41:18,856: === Step 1/10: Visiting CP06 (is_goal=False, remaining=299.1s) ===
+[rosout][INFO] 2026-12-24 03:41:18,861: Move [CP06-try1] -> pos=(1.836, -0.379, 0.279) quat=(-0.6137, 0.2659, 0.6084, 0.4272)
+[rosout][INFO] 2026-12-24 03:42:48,159: Move [CP06-try1] finished in 31.57s: ok=True code=0
+[rosout][INFO] 2026-12-24 03:42:48,802: [CP06] Pre-judge #1: est_lv=3 pos_err=0.009m center=3.62deg roll=2.63deg aruco=yes(3.62deg) rem=267.2s
+[rosout][INFO] 2026-12-24 03:42:55,843: checkpoint_passed(id=6) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-24 03:42:55,845: [CP06] PASSED on attempt 1!
+[rosout][INFO] 2026-12-24 03:42:55,846: === Step 2/10: Visiting CP07 (is_goal=False, remaining=264.2s) ===
+[rosout][INFO] 2026-12-24 03:42:55,848: Move [CP07-try1] -> pos=(1.562, -0.525, 0.478) quat=(-0.1498, 0.0177, 0.7815, -0.6053)
+[rosout][INFO] 2026-12-24 03:43:55,312: Move [CP07-try1] finished in 22.02s: ok=True code=0
+[rosout][INFO] 2026-12-24 03:43:55,905: [CP07] Pre-judge #1: est_lv=3 pos_err=0.008m center=2.81deg roll=1.15deg aruco=no rem=242.0s
+[rosout][INFO] 2026-12-24 03:43:57,961: checkpoint_passed(id=7) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-24 03:43:57,962: [CP07] PASSED on attempt 1!
+[rosout][INFO] 2026-12-24 03:43:57,965: === Step 3/10: Visiting CP03 (is_goal=False, remaining=241.1s) ===
+[rosout][INFO] 2026-12-24 03:43:57,967: Move [CP03-try1] -> pos=(3.350, -0.532, 0.691) quat=(-0.2333, 0.0035, 0.7327, -0.6393)
+[rosout][INFO] 2026-12-24 03:45:08,102: Move [CP03-try1] finished in 24.78s: ok=True code=0
+[rosout][INFO] 2026-12-24 03:45:12,598: [CP03] Pre-judge #1: est_lv=2 pos_err=0.019m center=12.25deg roll=6.59deg aruco=yes(11.68deg) rem=214.8s
+[rosout][INFO] 2026-12-24 03:45:12,600: [CP03] Executing precision refinement before judge validation
+[rosout][INFO] 2026-12-24 03:45:12,602: Move [CP03-refine] -> pos=(3.350, -0.532, 0.691) quat=(-0.2071, 0.0017, 0.7363, -0.6442)
+[rosout][INFO] 2026-12-24 03:45:21,083: Move [CP03-refine] finished in 3.01s: ok=True code=0
+[rosout][WARN] 2026-12-24 03:45:23,587: [CP03] Cannot confirm stable motion before judge; preserving remaining time (reserve=282.48081418469053)
+[rosout][INFO] 2026-12-24 03:45:23,589: [CP03] Post-refine: est_lv=2 pos_err=0.009m center=10.76deg roll=3.40deg nav_fresh=True solid_lv3=False stable=False speed=0.007m/s rate=0.139rad/s rem=210.8s
+[rosout][WARN] 2026-12-24 03:45:23,591: [CP03] Estimated level=2; preserving time for remaining route (reserve=282.48081418469053)
+[rosout][INFO] 2026-12-24 03:45:25,654: checkpoint_passed(id=3) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-24 03:45:25,656: [CP03] PASSED on attempt 1!
+[rosout][INFO] 2026-12-24 03:45:25,658: === Step 4/10: Visiting CP02 (is_goal=False, remaining=209.9s) ===
+[rosout][INFO] 2026-12-24 03:45:25,661: Move [CP02-try1] -> pos=(2.900, -0.509, 0.767) quat=(0.2044, -0.2384, 0.6083, -0.7289)
+[rosout][INFO] 2026-12-24 03:46:24,064: Move [CP02-try1] finished in 20.55s: ok=True code=0
+[rosout][INFO] 2026-12-24 03:46:24,710: [CP02] Pre-judge #1: est_lv=3 pos_err=0.009m center=1.89deg roll=1.13deg aruco=yes(0.93deg) rem=189.2s
+[rosout][INFO] 2026-12-24 03:46:26,767: checkpoint_passed(id=2) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-24 03:46:26,769: [CP02] PASSED on attempt 1!
+[rosout][INFO] 2026-12-24 03:46:26,770: === Step 5/10: Visiting CP04 (is_goal=False, remaining=188.4s) ===
+[rosout][WARN] 2026-12-24 03:46:26,780: PARALLEL PILOT CP04: testing one leg, distance=1.40m
+[rosout][INFO] 2026-12-24 03:46:27,870: PARALLEL PILOT progress CP04: t=0.0s distance=1.398m angle=76.8deg speed=0.006m/s rate=0.020rad/s fan_scale=0.40
+[rosout][INFO] 2026-12-24 03:46:38,540: PARALLEL PILOT progress CP04: t=4.0s distance=1.314m angle=42.9deg speed=0.046m/s rate=0.300rad/s fan_scale=0.57
+[rosout][INFO] 2026-12-24 03:46:48,656: PARALLEL PILOT progress CP04: t=8.0s distance=0.983m angle=20.6deg speed=0.106m/s rate=0.149rad/s fan_scale=0.40
+[rosout][INFO] 2026-12-24 03:46:58,217: PARALLEL PILOT progress CP04: t=12.0s distance=0.527m angle=8.5deg speed=0.094m/s rate=0.267rad/s fan_scale=0.84
+[rosout][INFO] 2026-12-24 03:47:07,960: PARALLEL PILOT progress CP04: t=16.0s distance=0.222m angle=13.7deg speed=0.049m/s rate=0.096rad/s fan_scale=0.48
+[rosout][INFO] 2026-12-24 03:47:18,093: PARALLEL PILOT progress CP04: t=20.0s distance=0.083m angle=0.1deg speed=0.018m/s rate=0.056rad/s fan_scale=1.00
+[rosout][INFO] 2026-12-24 03:47:18,829: PARALLEL PILOT exit CP04: reason=near_target_pos_att_refine elapsed=20.30s last={'distance': 0.07711503266117814, 'angle_deg': 0.5059704937605158, 'speed': 0.017161035695767678, 'angular_speed': 0.027570625890634394}
+[rosout][INFO] 2026-12-24 03:47:20,302: PARALLEL PILOT CP04 -> fallback
+[rosout][INFO] 2026-12-24 03:47:20,304: Move [CP04-try1] -> pos=(4.281, -0.511, 0.508) quat=(0.5297, -0.6359, 0.4422, -0.3455)
+[rosout][INFO] 2026-12-24 03:47:28,596: Move [CP04-try1] finished in 3.00s: ok=True code=0
+[rosout][INFO] 2026-12-24 03:47:29,369: [CP04] Pre-judge #1: est_lv=3 pos_err=0.019m center=4.01deg roll=1.14deg aruco=yes(4.01deg) rem=163.8s
+[rosout][INFO] 2026-12-24 03:47:31,419: checkpoint_passed(id=4) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-24 03:47:31,421: [CP04] PASSED on attempt 1!
+[rosout][INFO] 2026-12-24 03:47:31,423: === Step 6/10: Visiting CP05 (is_goal=False, remaining=163.1s) ===
+[rosout][INFO] 2026-12-24 03:47:31,425: Move [CP05-try1] -> pos=(5.650, -0.512, 0.829) quat=(0.5036, -0.4162, -0.4721, 0.5919)
+[rosout][INFO] 2026-12-24 03:49:10,229: Move [CP05-try1] finished in 35.82s: ok=True code=0
+[rosout][INFO] 2026-12-24 03:49:11,251: [CP05] Pre-judge #1: est_lv=3 pos_err=0.009m center=1.88deg roll=1.83deg aruco=yes(1.88deg) rem=126.9s
+[rosout][INFO] 2026-12-24 03:49:13,303: checkpoint_passed(id=5) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-24 03:49:13,304: [CP05] PASSED on attempt 1!
+[rosout][INFO] 2026-12-24 03:49:13,306: === Step 7/10: Visiting CP11 (is_goal=False, remaining=126.1s) ===
+[rosout][INFO] 2026-12-24 03:49:13,308: Move [CP11-try1] -> pos=(6.704, 0.355, 1.323) quat=(-0.1784, 0.0908, 0.0252, 0.9794)
+[rosout][INFO] 2026-12-24 03:50:55,399: Move [CP11-try1] finished in 34.56s: ok=True code=0
+[rosout][INFO] 2026-12-24 03:50:56,025: [CP11] Pre-judge #1: est_lv=3 pos_err=0.009m center=2.54deg roll=1.48deg aruco=yes(0.69deg) rem=91.3s
+[rosout][INFO] 2026-12-24 03:50:58,097: checkpoint_passed(id=11) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-24 03:50:58,099: [CP11] PASSED on attempt 1!
+[rosout][INFO] 2026-12-24 03:50:58,101: === Step 8/10: Visiting CP08 (is_goal=False, remaining=90.5s) ===
+[rosout][INFO] 2026-12-24 03:50:58,102: Move [CP08-try1] -> pos=(4.730, 0.087, 1.387) quat=(-0.2589, -0.6404, -0.2022, 0.6942)
+[rosout][INFO] 2026-12-24 03:52:22,513: Move [CP08-try1] finished in 29.55s: ok=True code=0
+[rosout][INFO] 2026-12-24 03:52:23,106: [CP08] Pre-judge #1: est_lv=3 pos_err=0.008m center=2.31deg roll=1.34deg aruco=yes(2.31deg) rem=60.7s
+[rosout][INFO] 2026-12-24 03:52:25,170: checkpoint_passed(id=8) -> success=True msg=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-24 03:52:25,173: [CP08] PASSED on attempt 1!
+[rosout][INFO] 2026-12-24 03:52:25,174: === Step 9/10: Visiting CP09 (is_goal=False, remaining=59.9s) ===
+[rosout][INFO] 2026-12-24 03:52:25,176: Move [CP09-try1] -> pos=(2.189, 0.564, 0.034) quat=(-0.5013, -0.6858, -0.3902, -0.3552)
+[rosout][INFO] 2026-12-24 03:54:20,511: Move [CP09-try1] finished in 38.21s: ok=False code=1
+[rosout][INFO] 2026-12-24 03:54:20,514: Move [CP09-try2] -> pos=(2.189, 0.564, 0.034) quat=(-0.5013, -0.6858, -0.3902, -0.3552)
+[rosout][WARN] 2026-12-24 03:55:19,924: Action [CP09-try2] reached sim timeout (17.7s); cancelling
+[rosout][INFO] 2026-12-24 03:55:19,927: Move [CP09-try2] finished in 17.78s: ok=False code=-1
+[rosout][INFO] 2026-12-24 03:55:19,929: Move [CP09] within 0.14m (0.014m); continuing to settle/judge
+[rosout][WARN] 2026-12-24 03:55:19,931: [HARD CUTOFF GUARD] Remaining 4.0s; reporting mission_finished.
+[rosout][INFO] 2026-12-24 03:55:19,933: PARALLEL PILOT summary: attempted=True aborted=False
+[rosout][INFO] 2026-12-24 03:55:19,934: Patrol finished (passed 8/10, remaining=4.0s). Reporting mission_finished.
+[rosout][INFO] 2026-12-24 03:55:19,961: mission_finished [attempt=1]: success=True msg=accepted remaining=3.9s
+[rosout][INFO] 2026-12-24 03:55:29,360: finish processing
+shutdown request: user request
+[krpc_user-2] process has finished cleanly
+
