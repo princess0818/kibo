@@ -1,0 +1,74 @@
+[rosout][INFO] 2026-12-31 03:20:03,768: [Kibo7-Regular-R3] course=regular aruco=True
+[rosout][INFO] 2026-12-31 03:20:07,516: /event/mission_start success=True remaining=299.99
+[rosout][INFO] 2026-12-31 03:20:07,540: /mission/get_checkpoints success=True remaining=299.98
+[rosout][INFO] 2026-12-31 03:20:07,543: R3 start pose=[0.2091432681940327, 0.007548472879812111, -0.004074496602630324] quat=[-6.176573228723628e-05, 2.4360936816646322e-05, 0.0005245226892913123, 0.999999860233734]
+[rosout][INFO] 2026-12-31 03:20:07,546: R3 CP 1 center=[1.4872489025908684, -0.5276941642635813, 0.5235407662096618] aim=[0.6043104372796955, -0.5104377423380737, 0.5250735317911946, -0.3139426584648143]
+[rosout][INFO] 2026-12-31 03:20:07,548: R3 CP 3 center=[3.3410265015116507, -0.5026238528324194, 0.49369098501478237] aim=[0.6822851850280526, -0.7155296847909136, 0.12666401104759967, -0.08037676766072241]
+[rosout][INFO] 2026-12-31 03:20:07,551: R3 CP 4 center=[4.162412286481633, -0.5270293548825322, 0.3644661185163325] aim=[0.2806463054469367, -0.45872942286575524, -0.5205570123232267, 0.6631933087398817]
+[rosout][INFO] 2026-12-31 03:20:07,553: R3 CP 5 center=[5.841873817552961, -0.5219086553126332, 0.9505144615818526] aim=[-0.5887562871040025, 0.7545370794502534, -0.13618962254020495, 0.2559144717333274]
+[rosout][INFO] 2026-12-31 03:20:07,555: R3 CP 6 center=[1.8484033673969769, -0.33304689617096833, 0.2867999275256099] aim=[0.07406618177902066, 0.6733504425915197, 0.0015965145729134392, 0.7356023608714836]
+[rosout][INFO] 2026-12-31 03:20:07,558: R3 CP 7 center=[1.324402431720503, -0.5192916779766008, 0.32766654806278867] aim=[0.6664946744893785, -0.4824367581419498, 0.3750429390269718, -0.42706254478330746]
+[rosout][INFO] 2026-12-31 03:20:07,560: R3 CP 8 center=[4.931771649579868, -0.006841142183768842, 1.4225819894959597] aim=[0.09477711651019749, 0.8046185688792581, -0.07321617440540269, -0.5815889000025231]
+[rosout][INFO] 2026-12-31 03:20:07,563: R3 CP 9 center=[2.0403377647770204, 0.5529768673229966, 0.0647810604167074] aim=[0.6392191351216275, 0.6510663351764933, 0.22461164701963024, 0.34214197713425626]
+[rosout][INFO] 2026-12-31 03:20:07,566: R3 CP 11 center=[6.69693143273543, 0.4069054767111957, 1.229493145983536] aim=[0.002767488138045439, -0.0002286999709270647, -0.043947473553697845, 0.999029983671149]
+[rosout][INFO] 2026-12-31 03:20:07,568: R3 CP 12 center=[0.4669675402434579, 0.07676805330295486, 0.01382543637818924] aim=[-0.1513968724343167, 0.2684550218665254, 0.9459912480980474, -0.10055568991185596]
+[rosout][INFO] 2026-12-31 03:20:07,597: Plan [6, 7, 1, 3, 5, 11, 8, 4, 9, 12] ETA=308.4 slack=-27.5 scale=1.00/1.04
+[rosout][INFO] 2026-12-31 03:20:07,601: CP06 target=[1.8349, -0.3302, 0.2844] xyzw=[0.07339, 0.66314, -0.00041, 0.74489] eta=31.75 left=299.95
+[rosout][INFO] 2026-12-31 03:21:27,666: CP06 move code=0 elapsed=28.99
+[rosout][WARN] 2026-12-31 03:21:28,213: CP6: navigation only frames=3 info=True age=0.8990000000000009 nav_dt=-0.7989999999999995
+[rosout][INFO] 2026-12-31 03:21:28,215: CP06 before check: level=3 d=0.0126 center=1.72 roll=0.46 image=- left=270.76
+[rosout][INFO] 2026-12-31 03:21:30,868: CP06 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 03:21:30,882: Plan [7, 1, 3, 5, 11, 8, 4, 9, 12] ETA=271.3 slack=-18.9 scale=0.97/1.03
+[rosout][INFO] 2026-12-31 03:21:30,887: CP07 target=[1.337, -0.5168, 0.3331] xyzw=[-0.65479, 0.4903, -0.38132, 0.43064] eta=22.44 left=269.73
+[rosout][INFO] 2026-12-31 03:22:32,784: CP07 move code=0 elapsed=22.72
+[rosout][WARN] 2026-12-31 03:22:33,204: CP7: navigation only frames=3 info=True age=0.5339999999999989 nav_dt=-0.43299999999999983
+[rosout][INFO] 2026-12-31 03:22:33,206: CP07 before check: level=3 d=0.0214 center=2.51 roll=0.97 image=- left=246.81
+[rosout][INFO] 2026-12-31 03:22:35,837: CP07 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 03:22:35,849: Plan [1, 3, 5, 11, 8, 4, 9, 12] ETA=249.6 slack=-19.6 scale=0.98/1.03
+[rosout][INFO] 2026-12-31 03:22:35,853: CP01 target=[1.4789, -0.5269, 0.5123] xyzw=[-0.61356, 0.50173, -0.52532, 0.30959] eta=13.34 left=245.78
+[rosout][INFO] 2026-12-31 03:22:57,184: CP01 move code=0 elapsed=8.13
+[rosout][WARN] 2026-12-31 03:22:57,731: CP1: navigation only frames=3 info=True age=0.9240000000000066 nav_dt=-0.8119999999999976
+[rosout][INFO] 2026-12-31 03:22:57,733: CP01 before check: level=1 d=0.0224 center=22.73 roll=22.39 image=- left=237.44
+[rosout][INFO] 2026-12-31 03:22:57,736: CP01 correction need=7.43 slack=-14.41 allowed=False
+[rosout][INFO] 2026-12-31 03:23:00,136: CP01 check #1 passed=True message=checkpoint accepted: band=1
+[rosout][INFO] 2026-12-31 03:23:00,145: Plan [3, 5, 11, 8, 4, 9, 12] ETA=214.1 slack=8.2 scale=0.86/0.99
+[rosout][INFO] 2026-12-31 03:23:00,147: CP03 target=[3.341, -0.5026, 0.4937] xyzw=[-0.68012, 0.71222, -0.14411, 0.09702] eta=27.86 left=236.41
+[rosout][INFO] 2026-12-31 03:24:32,160: CP03 move code=0 elapsed=33.03
+[rosout][WARN] 2026-12-31 03:24:32,634: CP3: navigation only frames=3 info=True age=1.8840000000000003 nav_dt=-1.7779999999999916
+[rosout][INFO] 2026-12-31 03:24:32,636: CP03 before check: level=3 d=0.0078 center=0.32 roll=0.96 image=- left=203.18
+[rosout][INFO] 2026-12-31 03:24:35,122: CP03 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 03:24:35,131: Plan [5, 11, 8, 4, 9, 12] ETA=191.8 slack=-2.3 scale=0.90/1.00
+[rosout][INFO] 2026-12-31 03:24:35,133: CP05 target=[5.8281, -0.5218, 0.948] xyzw=[-0.60138, 0.74686, -0.12926, 0.25266] eta=31.33 left=202.14
+[rosout][INFO] 2026-12-31 03:25:49,900: CP05 move code=0 elapsed=28.95
+[rosout][WARN] 2026-12-31 03:25:50,337: CP5: navigation only frames=3 info=True age=1.5570000000000164 nav_dt=-1.453000000000003
+[rosout][INFO] 2026-12-31 03:25:50,339: CP05 before check: level=1 d=0.0158 center=16.36 roll=26.78 image=- left=172.99
+[rosout][INFO] 2026-12-31 03:25:50,341: CP05 correction need=7.30 slack=0.11 allowed=False
+[rosout][INFO] 2026-12-31 03:25:52,765: CP05 check #1 passed=True message=checkpoint accepted: band=1
+[rosout][INFO] 2026-12-31 03:25:52,771: Plan [11, 8, 4, 9, 12] ETA=159.7 slack=1.3 scale=0.88/1.00
+[rosout][INFO] 2026-12-31 03:25:52,774: CP11 target=[6.6969, 0.4069, 1.2295] xyzw=[-0.02164, 0.00085, -0.04394, 0.9988] eta=31.58 left=171.96
+[rosout][INFO] 2026-12-31 03:27:25,061: CP11 move code=0 elapsed=33.35
+[rosout][INFO] 2026-12-31 03:27:26,068: CP11 before check: level=3 d=0.0133 center=1.78 roll=1.77 image=- left=138.26
+[rosout][INFO] 2026-12-31 03:27:28,921: CP11 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 03:27:28,926: Plan [8, 4, 9, 12] ETA=129.5 slack=-1.7 scale=0.90/1.00
+[rosout][INFO] 2026-12-31 03:27:28,929: CP08 target=[4.9241, -0.012, 1.4121] xyzw=[-0.10253, -0.79876, 0.06791, 0.58894] eta=31.30 left=137.22
+[rosout][INFO] 2026-12-31 03:28:57,698: CP08 move code=0 elapsed=31.38
+[rosout][WARN] 2026-12-31 03:28:58,100: CP8: navigation only frames=3 info=True age=0.6159999999999854 nav_dt=-0.5139999999999816
+[rosout][INFO] 2026-12-31 03:28:58,102: CP08 before check: level=3 d=0.0153 center=1.97 roll=0.64 image=- left=105.64
+[rosout][INFO] 2026-12-31 03:29:00,820: CP08 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 03:29:00,824: Plan [4, 9, 12] ETA=98.2 slack=-1.4 scale=0.90/1.00
+[rosout][INFO] 2026-12-31 03:29:00,828: CP04 target=[4.1619, -0.5138, 0.36] xyzw=[0.28065, -0.45873, -0.52056, 0.66319] eta=27.62 left=104.60
+[rosout][INFO] 2026-12-31 03:30:24,272: CP04 move code=0 elapsed=30.19
+[rosout][WARN] 2026-12-31 03:30:24,837: CP4: navigation only frames=3 info=True age=0.8880000000000052 nav_dt=-0.7810000000000059
+[rosout][INFO] 2026-12-31 03:30:24,839: CP04 before check: level=3 d=0.0203 center=2.37 roll=1.93 image=- left=74.20
+[rosout][INFO] 2026-12-31 03:30:27,614: CP04 check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 03:30:27,617: Plan [9, 12] ETA=71.8 slack=-4.8 scale=0.92/1.01
+[rosout][WARN] 2026-12-31 03:30:27,618: Budget fallback CP12 outstanding=[9]
+[rosout][INFO] 2026-12-31 03:30:27,620: CP12 GOAL target=[0.467, 0.0768, 0.0138] xyzw=[0.1514, -0.26846, -0.94599, 0.10056] eta=43.87 left=73.17
+[rosout][INFO] 2026-12-31 03:32:40,887: CP12 GOAL move code=0 elapsed=46.49
+[rosout][WARN] 2026-12-31 03:32:43,886: CP12 GOAL no stable fresh pose
+[rosout][INFO] 2026-12-31 03:32:45,050: CP12 GOAL before check: level=3 d=0.0342 center=1.58 roll=8.24 image=- left=25.12
+[rosout][INFO] 2026-12-31 03:32:47,738: CP12 GOAL check #1 passed=True message=checkpoint accepted: band=3
+[rosout][INFO] 2026-12-31 03:32:48,194: At goal; confirmed=9/10 passed=[1, 3, 4, 5, 6, 7, 8, 11, 12] left=23.89
+[rosout][INFO] 2026-12-31 03:32:48,230: /event/mission_finished success=True remaining=23.88
+shutdown request: user request
+[krpc_user-2] process has finished cleanly

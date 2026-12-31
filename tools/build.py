@@ -1,13 +1,16 @@
 import hashlib, io, sys, tarfile
 from pathlib import Path
 
-base, dest = map(Path, sys.argv[1:])
+base, dest = map(Path, sys.argv[1:3])
+version = sys.argv[3] if len(sys.argv)>3 else 'R3'
+if version not in ('R3','R4'):
+    raise SystemExit('Expected R3 or R4')
 expected = next(x.split()[0] for x in Path('docs/SHA256.txt').read_text().splitlines()
                 if x.endswith(' Kibo7-Regular-169R2.tar.gz'))
 if hashlib.sha256(base.read_bytes()).hexdigest() != expected:
     raise SystemExit('Use the original team R2 archive')
 target = 'catkin_ws/src/krpc_user/scripts/krpc_strategy.py'
-code = Path('src/R3/krpc_strategy.py').read_bytes()
+code = Path('src',version,'krpc_strategy.py').read_bytes()
 with tarfile.open(base) as src, tarfile.open(dest, 'x:gz') as out:
     src.getmember(target)
     for item in src:

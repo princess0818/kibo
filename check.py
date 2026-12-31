@@ -70,3 +70,13 @@ for budget,expected in [(1000,10),(5,1)]:
  m.run()
  assert len(set(visited))==expected and visited[-1]==12
 print('mock flow and image checks passed')
+
+from src.R4.krpc_strategy import Mission as R4Mission
+turn = R4Mission.short_turn
+assert turn(1, True, 22, 237, 40, 0, False)
+assert turn(1, True, 21, 172, 60, 1, False)
+for case in [(1,True,21,172,60,2,False),(1,True,21,172,60,0,True),
+             (1,False,21,172,60,0,False),(2,True,21,172,60,0,False),
+             (1,True,21,95,85,0,False),(1,True,21,70,20,0,False)]:
+    assert not turn(*case)
+print('R4 optional turn checks passed')
