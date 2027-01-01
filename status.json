@@ -2,8 +2,8 @@
   "course": "Regular",
   "platform": "official web",
   "baseline": "R2",
-  "candidate": "R4",
-  "candidate_web_status": "finished",
+  "candidate": "R6",
+  "candidate_web_status": "submitted",
   "scores_source": "team reported web UI",
   "runs": [
     {
@@ -66,14 +66,33 @@
         4
       ],
       "extra_turns": 0
+    },
+    {
+      "version": "R5",
+      "id": "20270101042039",
+      "score": 59,
+      "difficulty": "Hard",
+      "passed": 6,
+      "total": 10,
+      "seconds": 294.52,
+      "missed": [
+        1,
+        3,
+        4,
+        7
+      ],
+      "level2": [
+        12
+      ],
+      "path": "runs/r5-hard"
     }
   ],
-  "next": "Compare last three legs and coverage. R4 extra turn not triggered yet.",
+  "next": "Inspect R6 recovery, peak_drift, CP12 and checkpoint_detail",
   "submission": {
-    "filename": "Kibo7-Regular-R4-turn-pilot.tar.gz",
+    "filename": "Kibo7-Regular-R6-Hard.tar.gz",
     "level": "Hard",
-    "slot": 1,
     "simulator": "1.3",
-    "score": 91.1
+    "slot": 1,
+    "score": null
   }
 }
