@@ -1,0 +1,29 @@
+{
+  "version": "R7",
+  "id": "r7a",
+  "score": 86,
+  "difficulty": "Hard",
+  "passed": 8,
+  "total": 10,
+  "seconds": 277.6,
+  "missed": [
+    8,
+    9
+  ],
+  "level2": [],
+  "path": "runs/r7-r7a",
+  "levels": {
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 0,
+    "9": 0,
+    "10": 3,
+    "12": 3
+  },
+  "illegal": false,
+  "finished": true
+}

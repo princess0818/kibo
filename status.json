@@ -2,7 +2,7 @@
   "course": "Regular",
   "platform": "official web",
   "baseline": "R2",
-  "candidate": "R6",
+  "candidate": "R10",
   "candidate_web_status": "submitted",
   "scores_source": "team reported web UI",
   "runs": [
@@ -85,14 +85,180 @@
         12
       ],
       "path": "runs/r5-hard"
+    },
+    {
+      "version": "R6",
+      "id": "r6_050727",
+      "score": 90.2,
+      "difficulty": "Hard",
+      "passed": 9,
+      "total": 10,
+      "seconds": 277.9,
+      "missed": [
+        1
+      ],
+      "level2": [
+        3,
+        4,
+        12
+      ],
+      "path": "runs/r6-r6_050727"
+    },
+    {
+      "version": "R7",
+      "id": "r7a",
+      "score": 86,
+      "difficulty": "Hard",
+      "passed": 8,
+      "total": 10,
+      "seconds": 277.6,
+      "missed": [
+        8,
+        9
+      ],
+      "level2": [],
+      "path": "runs/r7-r7a"
+    },
+    {
+      "version": "R7",
+      "id": "20270101095826",
+      "score": 78.1,
+      "difficulty": "Hard",
+      "passed": 8,
+      "total": 10,
+      "seconds": 291.85,
+      "missed": [
+        1,
+        11
+      ],
+      "level2": [
+        5,
+        7
+      ],
+      "path": "runs/r7-20270101095826"
+    },
+    {
+      "version": "R7",
+      "id": "20270101095859",
+      "score": 73.3,
+      "difficulty": "Hard",
+      "passed": 7,
+      "total": 10,
+      "seconds": 285.95,
+      "missed": [
+        2,
+        6,
+        7
+      ],
+      "level2": [],
+      "path": "runs/r7-20270101095859"
+    },
+    {
+      "version": "R8",
+      "id": "20270101110158",
+      "score": 80.3,
+      "difficulty": "Hard",
+      "passed": 8,
+      "total": 10,
+      "seconds": 291.13,
+      "missed": [
+        2,
+        7
+      ],
+      "level2": [
+        6
+      ],
+      "path": "runs/r8-20270101110158"
+    },
+    {
+      "version": "R8",
+      "id": "20270101103010",
+      "score": 85.7,
+      "difficulty": "Hard",
+      "passed": 8,
+      "total": 10,
+      "seconds": 270.25,
+      "missed": [
+        8,
+        9
+      ],
+      "level2": [
+        4
+      ],
+      "path": "runs/r8-20270101103010"
+    },
+    {
+      "version": "R8",
+      "id": "20270101103217",
+      "score": 93.7,
+      "difficulty": "Hard",
+      "passed": 9,
+      "total": 10,
+      "seconds": 280.6,
+      "missed": [
+        9
+      ],
+      "level2": [
+        11
+      ],
+      "path": "runs/r8-20270101103217"
+    },
+    {
+      "version": "R9",
+      "id": "20270101122512",
+      "score": 95.5,
+      "difficulty": "Hard",
+      "passed": 9,
+      "total": 10,
+      "seconds": 281.57,
+      "missed": [
+        11
+      ],
+      "level2": [],
+      "path": "runs/r9-20270101122512"
+    },
+    {
+      "version": "R9",
+      "id": "20270101122653",
+      "score": 93.2,
+      "difficulty": "Hard",
+      "passed": 9,
+      "total": 10,
+      "seconds": 289.61,
+      "missed": [
+        11
+      ],
+      "level2": [],
+      "path": "runs/r9-20270101122653"
+    },
+    {
+      "version": "R9",
+      "id": "20270101122708",
+      "score": 89.4,
+      "difficulty": "Hard",
+      "passed": 9,
+      "total": 10,
+      "seconds": 295.17,
+      "missed": [
+        11
+      ],
+      "level2": [
+        12
+      ],
+      "path": "runs/r9-20270101122708"
     }
   ],
-  "next": "Inspect R6 recovery, peak_drift, CP12 and checkpoint_detail",
+  "next": "Compare R10 candidate lists, actual CP12 band, time and missed points against R9.",
   "submission": {
-    "filename": "Kibo7-Regular-R6-Hard.tar.gz",
+    "filename": "Kibo7-Regular-R10-Hard.tar.gz",
     "level": "Hard",
     "simulator": "1.3",
-    "slot": 1,
-    "score": null
+    "slots": [
+      1,
+      2,
+      3
+    ],
+    "score": null,
+    "sha256": "c4779f2b7634eb41341276951fc68dd57e43e077a6935091dcc13b712bbc3472"
   }
 }

@@ -1,5 +1,7 @@
 # 實測與決策紀錄
 
+[R6–R9 實測摘要](../status.json) · [R10 選點與限制](r10.md)
+
 ## R2 到底卡在哪裡？
 
 Normal 的順序為 6 → 1 → 7 → 3 → 5 → 8 → 9 → 12。CP05 初估 Lv1，微調 3.01 秒後官方判 Lv3。CP09 航段 41.60 秒。全程剩 54.41 秒。[原始判定](../runs/normal/result.json) · [程式日誌](../runs/normal/user_program_output.log)

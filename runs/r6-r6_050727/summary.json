@@ -1,0 +1,32 @@
+{
+  "version": "R6",
+  "id": "r6_050727",
+  "score": 90.2,
+  "difficulty": "Hard",
+  "passed": 9,
+  "total": 10,
+  "seconds": 277.9,
+  "missed": [
+    1
+  ],
+  "level2": [
+    3,
+    4,
+    12
+  ],
+  "path": "runs/r6-r6_050727",
+  "levels": {
+    "1": 0,
+    "2": 3,
+    "3": 2,
+    "4": 2,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 3,
+    "10": 3,
+    "12": 2
+  },
+  "illegal": false,
+  "finished": true
+}

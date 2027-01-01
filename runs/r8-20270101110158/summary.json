@@ -1,0 +1,31 @@
+{
+  "version": "R8",
+  "id": "20270101110158",
+  "score": 80.3,
+  "difficulty": "Hard",
+  "passed": 8,
+  "total": 10,
+  "seconds": 291.13,
+  "missed": [
+    2,
+    7
+  ],
+  "level2": [
+    6
+  ],
+  "path": "runs/r8-20270101110158",
+  "levels": {
+    "1": 3,
+    "2": 0,
+    "3": 3,
+    "5": 3,
+    "6": 2,
+    "7": 0,
+    "8": 3,
+    "9": 3,
+    "11": 3,
+    "12": 3
+  },
+  "illegal": false,
+  "finished": true
+}
