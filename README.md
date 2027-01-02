@@ -1,4 +1,4 @@
-R21 回到 R11 控制流程，三場 Hard 已提交。[測試狀態](runs/r21-hard.json)
+R21 回到 R11 控制流程，三場 Hard 平均 117.73 分，兩場取得終點獎勵。[測試狀態](runs/r21-hard.json)
 
 # Kibo-RPC 7 ｜ Regular 組飛行策略
 
