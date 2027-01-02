@@ -502,8 +502,15 @@
     }
   },
   "r22": {
-    "Hard": "submitted",
-    "Very Hard": "planned",
+    "Hard": {
+      "state": "finished",
+      "scores": [
+        130.4,
+        82.6,
+        86.7
+      ]
+    },
+    "Very Hard": "submitted",
     "sha256": "6e889969effa98e229f4ae05d437f61efae15490069c410d71aed33ee30f839c"
   }
 }
