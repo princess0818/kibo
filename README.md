@@ -1,4 +1,4 @@
-R21 回到 R11 控制流程，三場 Hard 平均 117.73 分，兩場取得終點獎勵。[測試狀態](runs/r21-hard.json)
+R22 六場均在 300 秒內結算。Hard 平均 99.90 分，Very Hard 平均 100.50 分。[Hard](runs/r22-hard.json) · [Very Hard](runs/r22-veryhard.json)
 
 # Kibo-RPC 7 ｜ Regular 組飛行策略
 

@@ -510,7 +510,14 @@
         86.7
       ]
     },
-    "Very Hard": "submitted",
+    "Very Hard": {
+      "state": "finished",
+      "scores": [
+        104.3,
+        103.3,
+        93.9
+      ]
+    },
     "sha256": "6e889969effa98e229f4ae05d437f61efae15490069c410d71aed33ee30f839c"
   }
 }
