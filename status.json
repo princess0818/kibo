@@ -338,7 +338,7 @@
     "removed_for_capacity": true
   },
   "r18": {
-    "state": "timeout_observed",
+    "state": "terminated",
     "course": "Regular",
     "level": "Hard",
     "simulator": "1.3",
@@ -371,11 +371,15 @@
     ]
   },
   "r19": {
-    "state": "offline_checked",
+    "state": "submitted",
     "course": "Regular",
     "level": "Hard",
     "simulator": "1.3",
-    "slots": [],
+    "slots": [
+      1,
+      2,
+      3
+    ],
     "sha256": "a3be428bb246f6f3f9042b0d3d5b45407518035012f4c6e3cdc152f1a3d313fd"
   }
 }
