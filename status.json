@@ -271,12 +271,25 @@
       2,
       3
     ],
-    "state": "in_progress",
+    "state": "reruns_in_progress",
     "scores": [
       null,
       null,
-      null
+      81.9
     ],
-    "sha256": "b97279d025d16cad411668e878300064793eb69c97cb6d77122dc2f039386110"
+    "sha256": "b97279d025d16cad411668e878300064793eb69c97cb6d77122dc2f039386110",
+    "initial": [
+      "terminated",
+      "terminated",
+      "finished"
+    ],
+    "reruns": [
+      1,
+      2
+    ]
+  },
+  "r16b": {
+    "state": "offline_only",
+    "sha256": "fff03901990c5c6f3630790b43684c0e7b4a67deb891cd92c227ac83453689ba"
   }
 }
