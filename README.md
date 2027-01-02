@@ -1,4 +1,4 @@
-R18 已提交三場 Regular Hard 1.3。[R17 觀察](runs/r17-hard.json) · [R18 測試](runs/r18-hard.json)
+R19 偏航處理更新。[R18 現場紀錄](runs/r18-hard.json) · [R19 測試狀態](runs/r19-hard.json)
 
 # Kibo-RPC 7 ｜ Regular 組飛行策略
 

@@ -338,7 +338,7 @@
     "removed_for_capacity": true
   },
   "r18": {
-    "state": "submitted",
+    "state": "timeout_observed",
     "course": "Regular",
     "level": "Hard",
     "simulator": "1.3",
@@ -347,6 +347,35 @@
       2,
       3
     ],
-    "sha256": "598e8e7fa399b5c7bbd9a56ed9209d0efd7ee98d780f26736a64e83538a654d6"
+    "sha256": "598e8e7fa399b5c7bbd9a56ed9209d0efd7ee98d780f26736a64e83538a654d6",
+    "observed_passed": [
+      4,
+      7,
+      4
+    ],
+    "last_observed_cp": [
+      3,
+      11,
+      10
+    ],
+    "executed_utc": [
+      "05:29:32",
+      "05:30:05",
+      "05:31:03"
+    ],
+    "date": "2027-01-02",
+    "goal_at_zero": [
+      false,
+      false,
+      false
+    ]
+  },
+  "r19": {
+    "state": "offline_checked",
+    "course": "Regular",
+    "level": "Hard",
+    "simulator": "1.3",
+    "slots": [],
+    "sha256": "a3be428bb246f6f3f9042b0d3d5b45407518035012f4c6e3cdc152f1a3d313fd"
   }
 }
