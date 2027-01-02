@@ -1,0 +1,74 @@
+"""Synthetic response checks only. No flight logs required."""
+import math
+
+from src.R18 import krpc_strategy as m
+from types import SimpleNamespace as N
+C=m.Mission
+assert C.departing((0,.04),.5,.10,1.5)
+assert not C.departing((0,.11),.5,.10,1.5)
+assert C.needs_brake((0,.06),.6,.08,.18,.44)
+assert not C.needs_brake((0,.06),.6,.08,.18,1.8)
+h=object.__new__(C)
+m.clock=lambda:t;h.check=lambda:None;h.left=lambda:200.;m.rospy=N(loginfo=lambda *a:None)
+for mode in ('quiet','moving','stale'):
+ t=0.;h.return_now=False
+ h.pause=lambda dt:globals().update(t=t+dt)
+ h.nav=lambda:N(t=0. if mode=='stale' else t,speed=.07 if mode=='moving' else 0.,spin=0.)
+ m.rospy.logwarn=lambda *args:None
+ assert bool(h.confirm_stop('test'))==(mode=='quiet')
+ print(mode,t,h.return_now)
+
+# Exercise real move/return decisions with a cancelled main leg.
+for case in ('budget','fault','pending','retry'):
+ h=object.__new__(C)
+ h.active=None
+ h.mode=None
+ h.return_now=False
+ h.stop_pending=case=='pending'
+ h.budget_cancel=False
+ h.watch_home=None if h.stop_pending else ([1,0,.7],[0,0,0,1])
+ h.home_cp={}
+ h.planner=N(cost=lambda *a:10.,goal_pose=lambda *a:h.watch_home)
+ h.left=lambda:20. if case=='budget' else 180.
+ sample=N(p=[1.,0.,.7],q=[0.,0.,0.,1.],speed=0.,spin=0.)
+ h.wait_nav=lambda:sample
+ events=[]
+ def brake(label):
+  events.append('stop')
+  return None if case=='pending' else sample
+ def move_once(target,label,reserve,**kw):
+  events.append(label)
+  if kw.get('learn'):
+   h.line_fault=case=='fault'
+   h.budget_cancel=case=='budget'
+   return False
+  return True
+ h.brake=brake
+ h.move_once=move_once
+
+ def confirm(label):
+  events.append('verify')
+  return sample
+ h.confirm_stop=confirm
+ target=([2.,0.,.7],sample.q)
+ ok=h.move(target,'test',19.,0.)
+ if case=='budget':assert events==['test','stop'] and h.return_now and not ok
+ if case=='pending':assert events==['stop'] and not ok
+ if case=='fault':assert events==['test','stop','test straight'] and h.return_now and not ok
+ if case=='retry':assert events==['test','stop','test retry']
+ print(case,events)
+
+m.CtlCommandGoal=N
+m.CtlStatusType=type('Status',(N,),dict(STOP_MOVING=20))
+m.CtlCommandResult=N(TERMINATE_SUCCESS=0)
+for states in ([sample],[None,sample],[None,None]):
+ h=object.__new__(C)
+ h.left=lambda:100.
+ calls=[]
+ h.action=lambda *args:calls.append(args[2])
+ h.command=object()
+ seq=iter(states)
+ h.confirm_stop=lambda label:next(seq)
+ assert h.brake('leg') is states[-1] and len(calls)==len(states)
+print('stop verification passed')
+

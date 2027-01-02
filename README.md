@@ -1,4 +1,4 @@
-R17 已提交兩場 Regular Hard 1.3，等待官方結果。詳見 [測試紀錄](runs/r17-hard.json)。
+R18 已提交三場 Regular Hard 1.3。[R17 觀察](runs/r17-hard.json) · [R18 測試](runs/r18-hard.json)
 
 # Kibo-RPC 7 ｜ Regular 組飛行策略
 
