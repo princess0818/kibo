@@ -1,4 +1,4 @@
-R20 飛行異常處理。[R19 結果](runs/r19-hard.json) · [R20 測試狀態](runs/r20-hard.json)
+R21 回到 R11 控制流程，三場 Hard 已提交。[測試狀態](runs/r21-hard.json)
 
 # Kibo-RPC 7 ｜ Regular 組飛行策略
 
