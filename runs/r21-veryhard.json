@@ -1,0 +1,69 @@
+{
+  "level": "Very Hard",
+  "runs": [
+    {
+      "slot": 1,
+      "score": 99.9,
+      "seconds": 266.99,
+      "finished": true,
+      "illegal": false,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        12
+      ],
+      "peak_m": 0.1904,
+      "turn_sec": 56.86,
+      "overlap_pct": 0.34
+    },
+    {
+      "slot": 2,
+      "score": 102.7,
+      "seconds": 291.99,
+      "finished": true,
+      "illegal": false,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12
+      ],
+      "peak_m": 0.1322,
+      "turn_sec": 53.19,
+      "overlap_pct": 2.11
+    },
+    {
+      "slot": 3,
+      "score": 95.9,
+      "seconds": 280.53,
+      "finished": true,
+      "illegal": false,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        12
+      ],
+      "peak_m": 0.1839,
+      "turn_sec": 49.88,
+      "overlap_pct": 3.35
+    }
+  ]
+}
