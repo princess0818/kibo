@@ -521,7 +521,24 @@
     "sha256": "6e889969effa98e229f4ae05d437f61efae15490069c410d71aed33ee30f839c"
   },
   "r23": {
-    "Very Hard": "submitted",
+    "Very Hard": {
+      "state": "two_terminated_one_finished",
+      "scores": [
+        null,
+        94.2,
+        null
+      ],
+      "viewer_or_result_counts": [
+        5,
+        9,
+        9
+      ],
+      "goal_cp_passed": [
+        false,
+        true,
+        false
+      ]
+    },
     "sha256": "36278924fce18b8e791075d276fd9df974dcf831da50094923b91412b3e38637"
   }
 }

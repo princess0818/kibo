@@ -1,0 +1,18 @@
+{
+  "state": "two_terminated_one_finished",
+  "scores": [
+    null,
+    94.2,
+    null
+  ],
+  "viewer_or_result_counts": [
+    5,
+    9,
+    9
+  ],
+  "goal_cp_passed": [
+    false,
+    true,
+    false
+  ]
+}
