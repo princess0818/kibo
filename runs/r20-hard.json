@@ -1,0 +1,18 @@
+{
+  "state": "submitted",
+  "course": "Regular",
+  "level": "Hard",
+  "simulator": "1.3",
+  "slots": [
+    1,
+    2,
+    3
+  ],
+  "executed_utc": [
+    "06:39:27",
+    "06:41:15",
+    "06:42:35"
+  ],
+  "date": "2027-01-02",
+  "sha256": "468acf24abe96c862debceb9f79e75f4394663ad38ff810b6ada28d8c8461d29"
+}

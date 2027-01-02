@@ -1,4 +1,4 @@
-R19 偏航處理更新。[R18 現場紀錄](runs/r18-hard.json) · [R19 測試狀態](runs/r19-hard.json)
+R20 飛行異常處理。[R19 結果](runs/r19-hard.json) · [R20 測試狀態](runs/r20-hard.json)
 
 # Kibo-RPC 7 ｜ Regular 組飛行策略
 
