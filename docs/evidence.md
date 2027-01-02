@@ -37,3 +37,9 @@ Hard 的初始順序為 2 → 3 → 5 → 11 → 10 → 8 → 4 → 6 → 9 → 
 ## R16
 
 [策略與離線限制](r16.md) · [官方測試進度](../runs/r16-hard.json)
+
+## R16 與 R17
+
+R16 依官方槽位記錄。槽 3 得 81.90 缺 CP5、11，槽 2 重測得 95.30 缺 CP11。兩場 Illegal=false、finished=true、goal.success=false。槽 1 重測截圖時間歸零，3/10，最後 CP4，無正式分數。
+
+R17 在 KEEP_POSE 時請求 STAND_BY，確認狀態和輸出靜默才接管。按預期位移和角度判斷停滯，記錄同步距離。執行 python check.py 和 python check_r17.py。離線通過不代表官方控制器會接受切換。槽 2、3 已提交，待驗證切換、偏移、同步距離和完賽率。保留 R16b 供回退。

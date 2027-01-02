@@ -1,0 +1,11 @@
+{
+  "state": "submitted",
+  "course": "Regular",
+  "level": "Hard",
+  "simulator": "1.3",
+  "slots": [
+    2,
+    3
+  ],
+  "sha256": "6b57e5c4cbc755a7d459396f42740300dde996b8e6868c3bdebcba56faec96a3"
+}

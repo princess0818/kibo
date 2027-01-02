@@ -8,10 +8,10 @@
     2,
     3
   ],
-  "state": "reruns_in_progress",
+  "state": "two_results_one_unscored",
   "scores": [
     null,
-    null,
+    95.3,
     81.9
   ],
   "sha256": "b97279d025d16cad411668e878300064793eb69c97cb6d77122dc2f039386110",
@@ -23,5 +23,15 @@
   "reruns": [
     1,
     2
-  ]
+  ],
+  "missing_by_slot": {
+    "2": [
+      11
+    ],
+    "3": [
+      5,
+      11
+    ]
+  },
+  "slot1": "03:28:55 timeout screenshot 3/10 CP4, no official result"
 }

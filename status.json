@@ -271,10 +271,10 @@
       2,
       3
     ],
-    "state": "reruns_in_progress",
+    "state": "two_results_one_unscored",
     "scores": [
       null,
-      null,
+      95.3,
       81.9
     ],
     "sha256": "b97279d025d16cad411668e878300064793eb69c97cb6d77122dc2f039386110",
@@ -286,10 +286,31 @@
     "reruns": [
       1,
       2
-    ]
+    ],
+    "missing_by_slot": {
+      "2": [
+        11
+      ],
+      "3": [
+        5,
+        11
+      ]
+    },
+    "slot1": "03:28:55 timeout screenshot 3/10 CP4, no official result"
   },
   "r16b": {
     "state": "offline_only",
     "sha256": "fff03901990c5c6f3630790b43684c0e7b4a67deb891cd92c227ac83453689ba"
+  },
+  "r17": {
+    "state": "submitted",
+    "course": "Regular",
+    "level": "Hard",
+    "simulator": "1.3",
+    "slots": [
+      2,
+      3
+    ],
+    "sha256": "6b57e5c4cbc755a7d459396f42740300dde996b8e6868c3bdebcba56faec96a3"
   }
 }

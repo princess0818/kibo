@@ -1,4 +1,4 @@
-最新實驗版 [R16](docs/r16.md) 已開始三場 Regular Hard 測試。下方保留歷史紀錄。
+R17 已提交兩場 Regular Hard 1.3，等待官方結果。詳見 [測試紀錄](runs/r17-hard.json)。
 
 # Kibo-RPC 7 ｜ Regular 組飛行策略
 
