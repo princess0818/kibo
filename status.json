@@ -260,5 +260,23 @@
     ],
     "score": null,
     "sha256": "c4779f2b7634eb41341276951fc68dd57e43e077a6935091dcc13b712bbc3472"
+  },
+  "r16": {
+    "version": "R16",
+    "course": "Regular",
+    "level": "Hard",
+    "simulator": "1.3",
+    "slots": [
+      1,
+      2,
+      3
+    ],
+    "state": "in_progress",
+    "scores": [
+      null,
+      null,
+      null
+    ],
+    "sha256": "b97279d025d16cad411668e878300064793eb69c97cb6d77122dc2f039386110"
   }
 }

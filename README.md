@@ -1,3 +1,5 @@
+最新實驗版 [R16](docs/r16.md) 已開始三場 Regular Hard 測試。下方保留歷史紀錄。
+
 # Kibo-RPC 7 ｜ Regular 組飛行策略
 
 **[R10 Hard](src/R10/krpc_strategy.py) 已提交官方 1.3 三場測試，待出分。** [R9 分析與 R10 回測](docs/r10.md) · [逐場結果](status.json)
